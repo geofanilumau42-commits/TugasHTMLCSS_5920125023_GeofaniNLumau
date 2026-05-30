@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            padding: 50px;
+        }
+        .container {
+            width: 700px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #444444;
+            margin-bottom: 30px;
+        }
+        /*STYLE DASAR TOMBOL*/
+        a.button {
+            height: 40px;
+            display: inline-block;
+            background-image: url("sprite.jpeg");
+            background-repeat: no-repeat;
+            text-indent: -9999px;
+            margin-right: 20px;
+            background-size: 1000px 100px;
+            width: 320px;
+            height: 40px;
+            overflow: hidden;
+        }
+        /*=======================
+        ADD TO BASKET
+        ========================*/
+ 
+        #add-to-basket {
+            width: 320px;
+        background-position: 0px 0px;
+        }
+        /*hover*/
+        #add-to-basket:hover{
+            background-position: 0px -40px;
+        }
+     
+        /*click*/
+        #add-to-basket:active{
+            background-position: 0px -80px;
+        }
+
+         /*======================
+        FRAMING OPTIONS
+        ========================*/
+
+        #framing-options {
+            width: 320px;
+            background-position: -350px 0px;
+        }
+
+        #framing-options:hover {
+            background-position: -350px -40px;
+        }
+        #framing-options:active {
+            background-position: -350px -80px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Sprite Buttons</h1>
+        <a href="#" class="button" id="add-to-basket">
+            Add to basket
+        </a>
+
+        <a href="#" class="button" id="framing-options">
+            Framing options
+        </a>
+    </div>
+</body>
+</html>
