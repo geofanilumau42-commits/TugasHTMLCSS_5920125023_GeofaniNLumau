@@ -1,0 +1,12 @@
+
+    img {
+        width:100px;
+    }
+
+#six-months {
+    vertical-align: text-top;}
+#one-year {
+    vertical-align: baseline;}
+#two-years {
+    vertical-align: text-bottom;}
+

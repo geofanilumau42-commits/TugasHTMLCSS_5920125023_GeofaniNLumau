@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        fieldset {
+            width: 350px;
+            border: 1px solid #dcdcdc;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: right;
+        }
+        legend {
+            background-color: #efefef;
+            border: 1px solid #dcdcdc;
+            border-radius: 10px;
+            padding: 10px 20px;
+            text-align: left;
+            text-transform: uppercase;
+        }
+        input {
+            margin: 10px;
+            padding: 5px;
+        }
+        input[type="submit"]{
+            background-color: #666666;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer
+        }
+        input[type="submit"]:hover{
+            background-color: #444444;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Newsletter</legend>
+            <label>Name:</label>
+            <input type="text"><br>
+            <label>Email:</label>
+            <input type="email"><br>
+            <input type="submit" value="Subscribe">
+        </fieldset>
+    </form>
+</body>
+</html>
